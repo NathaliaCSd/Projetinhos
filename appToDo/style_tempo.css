@@ -1,0 +1,54 @@
+#search{
+    border-radius: 5px 0 0 5px;
+    border: none;
+    padding: 10px;
+    font-size: 70%;
+    height: 42px;
+}
+
+#submit{
+    border-radius: 0 5px 5px 0;
+    padding: 10px;
+    font-size: 10px;
+    width: 5em;
+    cursor: pointer;
+}
+
+.tempo{
+    background-color: rgba(227, 193, 173, 0.85);
+    position: relative;
+    top: 30%;
+    border: 1px solid;
+    border-radius: 5px;
+    min-width: 540px;
+    max-width: 50%;
+    margin: auto;
+    padding: 2em;
+}
+
+.tempo_pesquisa{
+    display: flex;
+    flex-direction: column;
+    place-items: center;
+    justify-content: space-between;
+}
+
+#app_tempo{
+    display: flex;
+    width: 50%;
+}
+
+#tempo-result{
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 5px;
+    padding: 1.5em;
+    margin-top: 20px;
+    text-align: center;
+    align-items: center;
+    gap: 12px;
+}
+
+#tempo-result > img{
+    border-radius: 50%;
+    background-color: lightskyblue;
+}

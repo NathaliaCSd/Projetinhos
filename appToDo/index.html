@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<!-- COMO MELHORAR ESSE PROJETO: 
+ ADICIONAR HISTORICO DE TAREFAS
+ GUARDAR TAREFAS NUM PERFIL-->
+
+<head>
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style_tempo.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h2>TudoJunto</h2>
+            </div>
+        </nav>
+    </header>
+
+
+    <div class="todo">
+        <div id="todo-content">
+            <div id="header">
+                <h1>My To-Do List</h1>
+            </div>
+        </div>
+
+        <div id="todo-form">
+            <input type="text" class="input-item" name="input_box" id="input_box" placeholder="Add Task">
+
+            <button id="input-button" onclick="addTask()">
+                Add
+            </button>
+        </div>
+
+        <h2> Task List</h2>
+        <ul id="list-container">
+
+        </ul>
+
+        <hr>
+
+        <div class="counter-container">
+            <div id="task-counters">
+                Completed: <span id="completed-counter"> 0</span>
+                | Uncompleted: <span id="uncompleted-counter">0</span>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="tempo">
+        <section id="app_tempo">
+            <h1>Qual o tempo pra hoje?</h1>
+            <div class="tempo_pesquisa">
+                <input id="search" type="text" placeholder="Procure uma cidade" />
+                <input id="submit" type="submit" onclick="fetchWeather()" value="Procurar" />
+            </div>
+
+            <div id="weather-data" style="display: none;"></div>
+        </section>
+
+    </div>
+
+
+
+
+
+    <script type="text/javascript" src="script.js"></script>
+    <script type="text/javascript" src="script_tempo.js"></script>
+
+</body>
+
+</html>
